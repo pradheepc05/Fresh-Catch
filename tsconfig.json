@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "strict": false,
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "baseUrl": ".",
+    "paths": {
+      "@admin/*": ["./frontend/admin/src/*"],
+      "@supervisor/*": ["./frontend/supervisor/src/*"],
+      "@client/*": ["./frontend/client/src/*"],
+      "@fresh-catch/shared": ["./packages/shared/src/index.ts"],
+      "@fresh-catch/shared/*": ["./packages/shared/src/*"],
+      "@fresh-catch/api-client": ["./packages/api-client/src/index.ts"],
+      "@fresh-catch/api-client/*": ["./packages/api-client/src/*"]
+    }
+  },
+  "include": [
+    "frontend",
+    "backend",
+    "packages",
+    "database/seed"
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}

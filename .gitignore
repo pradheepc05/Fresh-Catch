@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+
+# Environment & Secrets (keep .env.example tracked)
+.env
+.env.*
+!.env.example
+
+# Build & Generated Output
+dist/
+build/
+*.tsbuildinfo
+
+# Logs & Temporary Files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+
+# Cache
+.cache/
+.vite/
+node_modules/.vite*/
+
+# Test Coverage
+coverage/
+.nyc_output/
+
+# Local Database Backups (keep schema, migrations & seeds tracked)
+database/backups/
+
+# OS-Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE Files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
