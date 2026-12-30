@@ -436,3 +436,4 @@ npm run test:api
 - **Project Name:** FRESH CATCH
 - **Description:** Full-stack seafood sales, inventory, and management system with Admin, Supervisor, and Client applications, Fastify REST API, and PostgreSQL database.
 - **Repository:** https://github.com/pradheepc05/Fresh-Catch.git
+# Fresh-Catch
